@@ -5,7 +5,7 @@ I'm a full-stack software engineer, indie developer, and AI-native product build
 ## Selected projects
 
 - **Kanso** — an Agent Skill for auditing and organizing the instructions coding agents use. [Repository](https://github.com/superbahbi/kanso)
-- **Mugai** — a mindfulness app that uses AI to personalize guided meditations.
+- **Mugai** — a mindfulness app that uses AI to personalize guided meditations. [Project site](https://mugai.zenzoewich.com/)
 - **Goyo** — an iPhone app for listening-first Korean vocabulary practice, with spaced repetition and offline audio. [Project site](https://goyo.zenzoewich.com/)
 
 ## Stack and current interests
